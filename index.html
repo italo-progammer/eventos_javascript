@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>testes de eventos</title>
+</head>
+<body onresize="console.log('houve um redimensionamento')">
+    <h1>Aprendendo Javascript</h1>
+    <h2> Eventos </h2>
+    <p id="texto"></p>
+    <button onclick="eventoClick()"> clique aqui</button><br>
+
+    <select onchange="mudou()" id="itens">
+        <option value="1">valor1</option>
+        <option value="2">valor2</option>
+        <option value="3">valor3</option>
+        <option value="4">valor4</option>
+    </select>
+
+
+
+    <div id="teste" onmousemove="adicionaTexto()" onmouseout="viraAzul()" onmouseover="viraVermelho()" style="margin: auto auto 80%; height: 200px; background-color: blue;">
+
+    </div>
+
+    <input onkeyup="teclaPressionada()" onblur="mudou()"  id="campoTexto" style="padding: 80px; font-size: 40px;" type="text" placeholder="digite alguma coisa">
+
+    
+
+    <script src="onclick.js"> 
+
+    </script>
+
+
+</body>
+</html>
